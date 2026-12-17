@@ -509,9 +509,9 @@ print(response.choices[0].message.content)
 
 ### Beginner Track (Start Here)
 
-1. **Session 01** - Chat Bootstrap
-2. **Session 02** - RAG Pipeline
-3. **Session 03** - Benchmark Models
+1. **Session 01** - [Chat Bootstrap](./session01_chat_bootstrap.ipynb)
+2. **Session 02** - [RAG Pipeline](./session02_rag_pipeline.ipynb)
+3. **Session 03** - [Benchmark Models](./session03_benchmark_oss_models.ipynb)
 
 **Time**: ~2 hours | **Focus**: Foundational patterns
 
