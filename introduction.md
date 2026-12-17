@@ -34,7 +34,7 @@ Three technological trends have converged to make Edge AI not just possible, but
 ### Critical Business Drivers
 
 **Privacy & Compliance**
-- Healthcare: Patient data must remain on-premises (HIPAA compliance)
+- Healthcare providers covered by HIPAA must protect electronic patient records whether stored on site or in the cloud
 - Finance: Transaction processing requires data sovereignty
 - Manufacturing: Proprietary processes need protection from exposure
 
