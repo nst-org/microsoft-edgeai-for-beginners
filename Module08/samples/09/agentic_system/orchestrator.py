@@ -3,6 +3,17 @@ Agent Orchestrator - Central coordination system for multi-agent workflows
 
 This module implements the core orchestration logic for managing multiple
 AI agents powered by Microsoft Foundry Local.
+
+Quick start (run inside an async function, for example with asyncio.run):
+
+    async with AgentOrchestrator() as orchestrator:
+        await orchestrator.add_agent(my_agent)        # my_agent is a BaseAgent
+        result = await orchestrator.execute_task("Summarize edge AI in 2 lines")
+        print(result.status, result.result)
+        print(orchestrator.get_status())
+
+"async with" calls initialize() on entry and cleanup() on exit, so agents
+and tasks are always shut down even if an error happens.
 """
 
 import asyncio
