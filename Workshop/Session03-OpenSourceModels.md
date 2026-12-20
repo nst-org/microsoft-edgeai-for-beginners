@@ -255,7 +255,7 @@ https://github.com/microsoft/Foundry-Local/tree/main/sdk/python
 with open("benchmark_report.md", "w") as f:
         f.write("|Model|Avg Latency|p95|TPS|\n|---|---|---|---|\n")
         for row in summary:
-                f.write(f"|{row['alias']}|{row['latency_avg']:.2f}|{row['latency_p95']:.2f}|{(row.get('tokens_per_sec_avg') or 0):.1f}|\n")
+                f.write(f"|{row['model']}|{row['latency_avg']:.2f}|{row['latency_p95']:.2f}|{(row.get('tokens_per_sec_avg') or 0):.1f}|\n")
 ```
 
 #### Deterministic Prompt Set Example
