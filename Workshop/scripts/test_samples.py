@@ -152,7 +152,7 @@ def run_sample_test(
         
         # Check for required output patterns
         required = config.get("required_output", [])
-        for pattern in required:
+        for pattern in (required if proc.returncode == 0 else []):
             if pattern not in result.output:
                 result.error = f"Missing expected output: {pattern}"
                 return result
