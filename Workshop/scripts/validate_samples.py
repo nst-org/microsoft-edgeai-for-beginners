@@ -148,6 +148,7 @@ def check_imports(filepath: Path, required: List[str], optional: List[str]) -> L
             elif isinstance(node, ast.ImportFrom):
                 if node.module:
                     imports.add(node.module.split('.')[0])
+                    imports.add(node.module.split('.')[-1])
         
         missing = []
         for req in required:
